@@ -93,8 +93,12 @@
             this.btnLoadSettings = new System.Windows.Forms.Button();
             this.btnSaveSettings = new System.Windows.Forms.Button();
             this.tabPage4 = new System.Windows.Forms.TabPage();
+            this.checkROI_btn = new System.Windows.Forms.Button();
+            this.clear_btn = new System.Windows.Forms.Button();
             this.AI_OCR = new System.Windows.Forms.Button();
+            this.Extand_btn = new System.Windows.Forms.Button();
             this.Radius_Btn = new System.Windows.Forms.Button();
+            this.TrainMode_btn = new System.Windows.Forms.Button();
             this.Circle_measurement = new System.Windows.Forms.CheckBox();
             this.Btn_Coordinates = new System.Windows.Forms.Button();
             this.Ocv_Detection = new System.Windows.Forms.Button();
@@ -216,10 +220,6 @@
             this.SysMessage_Textbox = new System.Windows.Forms.RichTextBox();
             this.label5 = new System.Windows.Forms.Label();
             this.panel17 = new System.Windows.Forms.Panel();
-            this.checkROI_btn = new System.Windows.Forms.Button();
-            this.clear_btn = new System.Windows.Forms.Button();
-            this.Extand_btn = new System.Windows.Forms.Button();
-            this.TrainMode_btn = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.groupBox3.SuspendLayout();
             this.groupBox4.SuspendLayout();
@@ -796,6 +796,20 @@
             this.tabPage4.UseVisualStyleBackColor = true;
             this.tabPage4.Click += new System.EventHandler(this.tabPage4_Click);
             // 
+            // checkROI_btn
+            // 
+            resources.ApplyResources(this.checkROI_btn, "checkROI_btn");
+            this.checkROI_btn.Name = "checkROI_btn";
+            this.checkROI_btn.UseVisualStyleBackColor = true;
+            this.checkROI_btn.Click += new System.EventHandler(this.checkROI_btn_Click_1);
+            // 
+            // clear_btn
+            // 
+            resources.ApplyResources(this.clear_btn, "clear_btn");
+            this.clear_btn.Name = "clear_btn";
+            this.clear_btn.UseVisualStyleBackColor = true;
+            this.clear_btn.Click += new System.EventHandler(this.clear_btn_Click_1);
+            // 
             // AI_OCR
             // 
             this.AI_OCR.BackColor = System.Drawing.Color.LightBlue;
@@ -804,6 +818,13 @@
             this.AI_OCR.UseVisualStyleBackColor = false;
             this.AI_OCR.Click += new System.EventHandler(this.AI_OCR_Click);
             // 
+            // Extand_btn
+            // 
+            resources.ApplyResources(this.Extand_btn, "Extand_btn");
+            this.Extand_btn.Name = "Extand_btn";
+            this.Extand_btn.UseVisualStyleBackColor = true;
+            this.Extand_btn.Click += new System.EventHandler(this.Extand_btn_Click);
+            // 
             // Radius_Btn
             // 
             this.Radius_Btn.BackColor = System.Drawing.Color.LightBlue;
@@ -811,6 +832,13 @@
             this.Radius_Btn.Name = "Radius_Btn";
             this.Radius_Btn.UseVisualStyleBackColor = false;
             this.Radius_Btn.Click += new System.EventHandler(this.Radius_Btn_Click);
+            // 
+            // TrainMode_btn
+            // 
+            resources.ApplyResources(this.TrainMode_btn, "TrainMode_btn");
+            this.TrainMode_btn.Name = "TrainMode_btn";
+            this.TrainMode_btn.UseVisualStyleBackColor = true;
+            this.TrainMode_btn.Click += new System.EventHandler(this.TrainMode_btn_Click);
             // 
             // Circle_measurement
             // 
@@ -1702,35 +1730,7 @@
             resources.ApplyResources(this.panel17, "panel17");
             this.panel17.Name = "panel17";
             // 
-            // checkROI_btn
-            // 
-            resources.ApplyResources(this.checkROI_btn, "checkROI_btn");
-            this.checkROI_btn.Name = "checkROI_btn";
-            this.checkROI_btn.UseVisualStyleBackColor = true;
-            this.checkROI_btn.Click += new System.EventHandler(this.checkROI_btn_Click_1);
-            // 
-            // clear_btn
-            // 
-            resources.ApplyResources(this.clear_btn, "clear_btn");
-            this.clear_btn.Name = "clear_btn";
-            this.clear_btn.UseVisualStyleBackColor = true;
-            this.clear_btn.Click += new System.EventHandler(this.clear_btn_Click_1);
-            // 
-            // Extand_btn
-            // 
-            resources.ApplyResources(this.Extand_btn, "Extand_btn");
-            this.Extand_btn.Name = "Extand_btn";
-            this.Extand_btn.UseVisualStyleBackColor = true;
-            this.Extand_btn.Click += new System.EventHandler(this.Extand_btn_Click);
-            // 
-            // TrainMode_btn
-            // 
-            resources.ApplyResources(this.TrainMode_btn, "TrainMode_btn");
-            this.TrainMode_btn.Name = "TrainMode_btn";
-            this.TrainMode_btn.UseVisualStyleBackColor = true;
-            this.TrainMode_btn.Click += new System.EventHandler(this.TrainMode_btn_Click);
-            // 
-            // Form1
+            // MainForm
             // 
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -1744,7 +1744,7 @@
             this.Controls.Add(this.panel2);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.MaximizeBox = false;
-            this.Name = "Form1";
+            this.Name = "MainForm";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form1_FormClosing);
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();

@@ -2006,141 +2006,68 @@ namespace BasicDemo
 
         }
 
-        private void Tpg_IpConfig_Paint(object sender, PaintEventArgs e)
+        private void PaintGradient(Control control, PaintEventArgs e)
         {
+            Rectangle rect = control.ClientRectangle;
+
             using (LinearGradientBrush brush = new LinearGradientBrush(
-                Tpg_IpConfig.ClientRectangle,
-                Color.LightCyan,
-                Color.LightSteelBlue,
+                rect,
+                Color.FromArgb(120, 190, 220),  // Top color (sky)
+                Color.White,                   // Bottom color
                 LinearGradientMode.Vertical))
             {
-                e.Graphics.FillRectangle(brush, Tpg_IpConfig.ClientRectangle);
-
+                e.Graphics.FillRectangle(brush, rect);
             }
+        }
+
+        private void Tpg_IpConfig_Paint(object sender, PaintEventArgs e)
+        {
+            PaintGradient(Tpg_IpConfig, e);
 
         }
         private void panel3_Paint(object sender, PaintEventArgs e)
         {
-            using (System.Drawing.Drawing2D.LinearGradientBrush brush =
-        new System.Drawing.Drawing2D.LinearGradientBrush(panel3.ClientRectangle,
-                                                         Color.LightBlue,
-                                                         Color.SteelBlue,
-                                                         90F))
-            {
-                e.Graphics.FillRectangle(brush, panel3.ClientRectangle);
-            }
-
+            PaintGradient(panel3, e);
         }
-        private void tabPage4_Paint(object sender, PaintEventArgs e)
-        {
-            using (LinearGradientBrush brush = new LinearGradientBrush(
-                tabPage2.ClientRectangle,
-                Color.SkyBlue,
-                Color.LightCyan,
-                90F)
-            {
-            })
-            {
-                e.Graphics.FillRectangle(brush, tabPage2.ClientRectangle);
-            }
 
-        }
-        private void tabPage5_Paint(object sender, PaintEventArgs e)
+        private void tabPage1_Paint(object sender, PaintEventArgs e)
         {
-            using (LinearGradientBrush brush = new LinearGradientBrush(
-                tabPage2.ClientRectangle,
-                Color.LightSteelBlue,
-                Color.AliceBlue,
-                90F))
-            {
-                e.Graphics.FillRectangle(brush, tabPage2.ClientRectangle);
-            }
-
+            PaintGradient(tabPage1, e);
         }
 
         private void tabPage2_Paint(object sender, PaintEventArgs e)
         {
-            using (LinearGradientBrush brush = new LinearGradientBrush(
-                tabPage3.ClientRectangle,
-                Color.SteelBlue,
-                Color.LightSteelBlue,
-                90F))
-            {
-                e.Graphics.FillRectangle(brush, tabPage3.ClientRectangle);
-            }
-
+            PaintGradient(tabPage2, e);
         }
+
         private void tabPage3_Paint(object sender, PaintEventArgs e)
         {
-            using (LinearGradientBrush brush = new LinearGradientBrush(
-                tabPage4.ClientRectangle,
-                Color.CornflowerBlue,
-                Color.PowderBlue,
-                90F))
-            {
-                e.Graphics.FillRectangle(brush, tabPage4.ClientRectangle);
-            }
+            PaintGradient(tabPage3, e);
         }
-        private void tabPage1_Paint(object sender, PaintEventArgs e)
+
+        private void tabPage4_Paint(object sender, PaintEventArgs e)
         {
+            PaintGradient(tabPage4, e);
+        }
 
-            Graphics g = e.Graphics;
-            Rectangle rect = this.tabPage1.ClientRectangle;
-            using (LinearGradientBrush brush = new LinearGradientBrush(
-                rect,
-                Color.SteelBlue,
-                Color.LightSkyBlue,
-                LinearGradientMode.Vertical))
-            {
-                g.FillRectangle(brush, rect);
-
-            }
-
+        private void tabPage5_Paint(object sender, PaintEventArgs e)
+        {
+            PaintGradient(tabPage5, e);
         }
 
         private void tabPage6_Paint(object sender, PaintEventArgs e)
         {
-            using (LinearGradientBrush brush = new LinearGradientBrush(
-        tabPage6.ClientRectangle,
-        Color.LightSkyBlue,
-        Color.PowderBlue,
-        90F))
-            {
-                e.Graphics.FillRectangle(brush, tabPage6.ClientRectangle);
-
-            }
-
+            PaintGradient(tabPage6, e);
         }
-        private void ipSet_panel_Paint(object sender, PaintEventArgs e)
-        {
-            using (LinearGradientBrush brush = new LinearGradientBrush(
-                ipSet_panel.ClientRectangle,
-                Color.AliceBlue,
-                Color.LightSkyBlue,
-                90F))
-            {
 
-                e.Graphics.FillRectangle(brush, ipSet_panel.ClientRectangle);
-
-            }
-
-        }
         private void panel1_Paint(object sender, PaintEventArgs e)
         {
-            Graphics g = e.Graphics;
-            Rectangle rect = this.panel1.ClientRectangle;
-            g.Clear(this.panel1.Parent.BackColor);
-            using (LinearGradientBrush brush = new LinearGradientBrush(
-                rect,
-                Color.White,
-                Color.LightSteelBlue,
-                LinearGradientMode.Horizontal))
-            {
+            Graphics g = e.Graphics; Rectangle rect = this.panel1.ClientRectangle; g.Clear(this.panel1.Parent.BackColor); using (LinearGradientBrush brush = new LinearGradientBrush(rect, Color.White, Color.LightSteelBlue, LinearGradientMode.Horizontal)) { g.FillRectangle(brush, rect); }
+        }
 
-                g.FillRectangle(brush, rect);
-
-            }
-
+        private void ipSet_panel_Paint(object sender, PaintEventArgs e)
+        {
+            PaintGradient(ipSet_panel, e);
         }
         private void APP_CLOSE_Click(object sender, EventArgs e)
         {
